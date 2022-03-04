@@ -19,4 +19,4 @@ String.prototype.toBuffer = function() {
 }
 ```
 
-Then you can work with the RawMemory string in binary.
+Then you can work with the RawMemory string in binary, using your Memory class.
